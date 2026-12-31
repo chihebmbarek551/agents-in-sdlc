@@ -38,7 +38,7 @@ Tailspin Toys는 전체를 사전 렌더링합니다. 브라우저 코드는 호
 1. Copilot CLI에 다음을 입력합니다.
 
     ```text
-    Use the Azure skills to add an Azure Functions v4 Node.js and TypeScript project in api with one POST /api/concierge endpoint that invokes my deployed Backer Concierge hosted agent. This Function will run locally only; don't add it to azure.yaml or create Azure deployment infrastructure. Use DefaultAzureCredential with my local Azure sign-in. Keep the HTTP trigger thin, isolate the Foundry client in a unit-testable module, validate and limit request bodies, set explicit timeouts, and return sanitized errors. Store the Foundry project endpoint and agent name in local server-side settings that are excluded from version control. Never return credentials or access tokens to the browser. The Astro site is `output: 'static'` with no dev proxy, so also add a local-only Vite dev-server proxy for /api to the Function's port in astro.config.mjs, so relative /api/concierge requests reach it during `astro dev`.
+    Azure skills를 사용하여 api에 Azure Functions v4 Node.js 및 TypeScript 프로젝트를 추가하고 배포된 Backer Concierge 호스팅 에이전트를 호출하는 POST /api/concierge 엔드포인트 하나를 만들어 주세요. 이 Function은 로컬에서만 실행하며 azure.yaml에 추가하거나 Azure 배포 인프라를 만들지 마세요. 로컬 Azure 로그인으로 DefaultAzureCredential을 사용해 주세요. HTTP 트리거는 얇게 유지하고 Foundry 클라이언트는 단위 테스트 가능한 모듈로 분리하며 요청 본문을 검증하고 제한하고 명시적 타임아웃을 설정하고 정제된 오류를 반환해 주세요. Foundry 프로젝트 엔드포인트와 에이전트 이름은 버전 관리에서 제외한 로컬 서버 측 설정에 저장해 주세요. 자격 증명이나 액세스 토큰을 브라우저에 반환하지 마세요. Astro 사이트는 `output: 'static'`이며 dev proxy가 없으므로 /api 요청을 `astro dev` 중 Function 포트로 전달하는 로컬 전용 Vite dev-server proxy도 astro.config.mjs에 추가해 주세요.
 
     For conversation state, generate a high-entropy handle on the server, map it to the Foundry conversation server-side with an expiration, and never expose a raw Foundry conversation or thread identifier. Reject malformed, expired, and unknown handles. Add focused unit tests.
     ```
@@ -49,7 +49,7 @@ Tailspin Toys는 전체를 사전 렌더링합니다. 브라우저 코드는 호
 3. Copilot CLI로 돌아가 로컬 프록시 테스트를 요청합니다.
 
     ```text
-    Send a request to the local /api/concierge endpoint asking "Which games are under $30?" and show me the sanitized JSON response. Confirm that the request reaches the deployed Backer Concierge through DefaultAzureCredential.
+    로컬 /api/concierge 엔드포인트에 "Which games are under $30?"라고 요청하고 정제된 JSON 응답을 보여 주세요. DefaultAzureCredential을 통해 요청이 배포된 Backer Concierge에 도달하는지 확인해 주세요.
     ```
 
 4. 응답을 살펴봅니다. 카탈로그에 가격 정보가 없다고 설명해야 합니다. Foundry 토큰, 자격 증명, 프로젝트 엔드포인트, 원본 Foundry 대화 식별자, 스택 추적이 포함되어서는 안 됩니다.

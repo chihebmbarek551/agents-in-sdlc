@@ -35,11 +35,11 @@ Tailspin Toys에는 모델의 일회성 답변 이상이 필요합니다. 후원
 1. Copilot CLI에 다음 프롬프트를 입력합니다.
 
     ```text
-    Use the Microsoft Foundry Skill to scaffold a hosted Backer Concierge in this existing repository using the project and model deployment we selected. Start from the Python 3.13 Basic hosted-agent sample, use Microsoft Agent Framework with the Responses API and code deployment, and keep the agent in agent/backer-concierge. Keep one azure.yaml at the repository root with a service using host: azure.ai.agent.
+    Microsoft Foundry Skill을 사용하여 선택한 프로젝트와 모델 배포로 기존 리포지토리에 호스팅 Backer Concierge를 스캐폴딩해 주세요. Python 3.13 Basic hosted-agent 샘플에서 시작하고 Microsoft Agent Framework와 Responses API 및 코드 배포를 사용하며 에이전트를 agent/backer-concierge에 유지해 주세요. 리포지토리 루트에 host: azure.ai.agent를 사용하는 서비스가 있는 azure.yaml 하나만 유지해 주세요.
 
-    Ground every answer in db/catalog.json. Never invent games, publishers, ratings, funding totals, backer counts, pledge tiers, prices, player counts, play times, or release dates. Ask one short clarifying question when a request is vague and preserve conversation context. Ensure the catalog is copied into the deployable service during preparation so the deployed agent never depends on a file outside its service directory. Add focused tests for catalog loading and grounding behavior.
+    모든 답변을 db/catalog.json에 근거해 주세요. 게임, 퍼블리셔, 별점, 펀딩 총액, 후원자 수, pledge tiers, 가격, 플레이어 수, 플레이 시간, 출시일을 지어내지 마세요. 요청이 모호하면 짧은 확인 질문 하나를 하고 대화 컨텍스트를 보존해 주세요. 준비 과정에서 카탈로그가 배포 가능한 서비스로 복사되어 배포된 에이전트가 서비스 디렉터리 밖의 파일에 의존하지 않도록 해 주세요. 카탈로그 로드와 근거 행동에 대한 집중 테스트를 추가해 주세요.
 
-    Scaffold and test locally, but do not deploy the hosted agent yet. Stop and ask me to authenticate if needed.
+    로컬에서 스캐폴딩하고 테스트하되 호스팅 에이전트는 아직 배포하지 마세요. 인증이 필요하면 멈추고 확인해 주세요.
     ```
 
 2. 세션을 살펴보며 Foundry 프로젝트, 모델 배포, 에이전트 이름, 환경에 대한 질문에 응답합니다.

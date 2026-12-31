@@ -60,9 +60,9 @@ Tailspin Toys 팀이 단위 테스트, 린트, 타입 검사 실행을 위해 �
 3. 파일 끝에 다음 섹션을 추가합니다.
 
     ```markdown
-    ## Results output formatting
+    ## 결과 출력 형식
 
-    Upon completion, report each command that ran and whether it passed, failed, or was blocked. Include test counts, durations, errors, warnings, and other metrics only when the tool reports them. Identify the next action for any failure or blocker, and never describe a skipped or incomplete check as passed.
+    완료되면 실행한 각 명령과 통과, 실패 또는 차단 여부를 보고해 주세요. 도구가 보고한 경우에만 테스트 수, 소요 시간, 오류, 경고 및 기타 지표를 포함해 주세요. 실패나 차단 항목에 대한 다음 조치를 명시하고 건너뛰거나 완료하지 않은 검사를 통과했다고 설명하지 마세요.
     ```
 
 파일이 자동으로 저장됩니다.

@@ -39,14 +39,14 @@ next: false
 1. Copilot에 프록시 생성을 요청합니다.
 
    ```text
-   Add a local Azure Functions proxy in api for the static Astro site to call my deployed Backer Concierge securely during development. Use my existing local Azure sign-in to call the hosted agent, keep all credentials out of the browser, protect conversation state with opaque handles, validate requests, sanitize errors, add focused tests, and configure the Astro dev server so /api requests reach the local Function. Don't create public deployment infrastructure.
+   정적 Astro 사이트가 개발 중 배포된 Backer Concierge를 안전하게 호출할 수 있도록 api에 로컬 Azure Functions proxy를 추가해 주세요. 기존 로컬 Azure 로그인을 사용하여 호스팅 에이전트를 호출하고 모든 자격 증명을 브라우저 밖에 유지하며 불투명 핸들로 대화 상태를 보호하고 요청을 검증하고 오류를 정제하고 집중 테스트를 추가하며 /api 요청이 로컬 Function에 도달하도록 Astro dev 서버를 구성해 주세요. 공개 배포 인프라를 만들지 마세요.
    ```
 
 2. 변경 사항을 수락하기 전에 검토합니다. 자격 증명과 Foundry 대화 식별자를 서버에 유지하고, 로컬 설정을 버전 관리에서 제외하며, 요청에 제한을 적용하고, 관련 테스트를 통과했는지 확인합니다.
 3. UI를 만들기 전에 백엔드가 작동함을 입증합니다.
 
    ```text
-   Start the local Functions host and test /api/concierge by asking "Which games are under $30?" Show me the sanitized response and confirm that no credentials or internal conversation identifiers are returned.
+   로컬 Functions 호스트를 시작하고 "Which games are under $30?"라고 요청하여 /api/concierge를 테스트해 주세요. 정제된 응답을 보여 주고 자격 증명이나 내부 대화 식별자가 반환되지 않는지 확인해 주세요.
    ```
 
 4. 터미널의 응답을 확인합니다. 답변을 담은 `response` 속성이 있는 유효한 JSON이어야 하며, 지어낸 가격 정보나 자격 증명, 내부 대화 식별자가 없어야 합니다. 점검에 실패하면 Copilot에 수정을 요청하고 백엔드 테스트를 반복합니다.
